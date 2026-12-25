@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#070c0a">
+  <meta name="description" content="AUREOLE 光络 —— 起初散落如星野的粒子，随光标移动缓缓聚拢，最终交织成一枚近圆星环。">
+  <title>AUREOLE 光络 · 粒子互动实验</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="backdrop" aria-hidden="true"></canvas>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="AUREOLE 光络">
+      <span class="brand-mark" aria-hidden="true"><i></i></span>
+      <span class="brand-name">AUREOLE</span>
+      <span class="brand-cn">光络</span>
+    </a>
+    <div class="top-meta">
+      <span class="issue">GENERATIVE STUDY <b>—</b> 001</span>
+      <span class="live"><i></i> LIVE</span>
+    </div>
+  </header>
+
+  <section class="hero-copy" aria-labelledby="hero-title">
+    <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>PARTICLE FIELD <span class="slash">/</span> 粒子光场</p>
+    <h1 id="hero-title">光随你动<br><span>聚而成环</span></h1>
+    <p class="lede">起初，微光如星野般散落。随着光标移动，它们被缓缓牵引、旋聚，最终交织成一枚会呼吸的近圆星环。</p>
+  </section>
+
+  <footer class="bottombar">
+    <div class="readout" aria-hidden="true">
+      <span class="readout-label">CENTRE</span>
+      <span class="readout-value"><b id="coord-x">0914</b><i>/</i><b id="coord-y">0423</b></span>
+      <span class="readout-sub">724 PARTICLES <i>·</i> ASSEMBLY <b id="assembly">00</b>%</span>
+    </div>
+
+    <div class="palette" role="group" aria-label="选择色谱">
+      <span class="palette-title">色谱</span>
+      <button type="button" class="palette-btn is-active" data-palette="prism" aria-pressed="true" title="虹彩色谱">
+        <span class="swatch swatch-prism" aria-hidden="true"><i></i><i></i><i></i></span><span>虹彩</span>
+      </button>
+      <button type="button" class="palette-btn" data-palette="ember" aria-pressed="false" title="余烬色谱">
+        <span class="swatch swatch-ember" aria-hidden="true"><i></i><i></i><i></i></span><span>余烬</span>
+      </button>
+      <button type="button" class="palette-btn" data-palette="tide" aria-pressed="false" title="潮汐色谱">
+        <span class="swatch swatch-tide" aria-hidden="true"><i></i><i></i><i></i></span><span>潮汐</span>
+      </button>
+    </div>
+
+    <div class="hint">
+      <span class="hint-orbit" aria-hidden="true"><i></i></span>
+      <span><span class="hint-desktop" id="hint-desktop">移动光标 · 引星成环</span><span class="hint-compact" id="hint-compact">移动光标 · 引星成环</span></span>
+    </div>
+  </footer>
+
+  <div class="cursor" id="cursor" aria-hidden="true"><i></i></div>
+  <div class="sr-only" id="live-region" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
